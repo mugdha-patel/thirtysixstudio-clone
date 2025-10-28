@@ -87,7 +87,7 @@ const App = () => {
             </div>
           </div>
           <div className="w-full">
-            <h1 ref={headingref} className='text-[16.5rem] leading-none font-normal tracking-tight'>Thirtysixstudio</h1>
+            <h1 ref={headingref} className='text-[16.5rem] cursor-pointer leading-none font-normal tracking-tight'>Thirtysixstudio</h1>
           </div>
         </div>
       </div>
